@@ -2,7 +2,7 @@ mod make;
 
 pub use std::thread::spawn;
 
-pub use make::Make;
+pub use make::{make,Make};
 
 #[macro_export]
 macro_rules! go {

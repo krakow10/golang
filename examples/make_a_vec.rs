@@ -1,6 +1,6 @@
 extern crate golang;
 
-use golang::Make;
+use golang::make;
 
 use std::fmt::Display;
 
@@ -11,7 +11,7 @@ fn print_vec<T>(v : Vec<T>) where T : Display {
 }
 
 fn main() {
-    let mut v : Vec<i32> = Make::make();
+    let mut v : Vec<i32> = make();
     v.push(4);
     v.push(8);
     v.push(15);

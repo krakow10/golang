@@ -1,5 +1,9 @@
 use std::sync::mpsc::{Receiver,Sender,channel};
 
+pub fn make<M: Make>() -> M {
+	Make::make()
+}
+
 /// Make is a trait that provides a single function to ambiguously create
 /// multiple different kinds of data. The slow and ruinous permeation of years
 /// worth of technical debt will be worth the saved keystrokes, I'm certain.

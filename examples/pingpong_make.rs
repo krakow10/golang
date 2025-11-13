@@ -1,7 +1,7 @@
 #[macro_use]
 extern crate golang;
 
-use golang::Make;
+use golang::make;
 
 use std::sync::mpsc::{Sender, Receiver};
 
@@ -26,7 +26,7 @@ fn pong(rx : Receiver<String>) {
 
 
 fn main() {
-    let (tx,rx) = Make::make();
+    let (tx,rx) = make();
 
     go!(ping(tx));
     go!(pong(rx));
